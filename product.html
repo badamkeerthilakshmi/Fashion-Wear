@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>FashionWear | Product</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container">
+
+<nav class="navbar">
+
+<div class="logo">
+
+<a href="index.html">
+
+FashionWear
+
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="product-details">
+
+<div class="container">
+
+<div id="productDetails"></div>
+
+<!-- ============================= -->
+<!-- Reviews Section -->
+<!-- ============================= -->
+
+<section class="review-section">
+
+<h2>Customer Reviews</h2>
+
+<div class="review-form">
+
+<label>Rating</label>
+
+<select id="rating">
+
+<option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+
+<option value="⭐⭐⭐⭐☆">⭐⭐⭐⭐☆</option>
+
+<option value="⭐⭐⭐☆☆">⭐⭐⭐☆☆</option>
+
+<option value="⭐⭐☆☆☆">⭐⭐☆☆☆</option>
+
+<option value="⭐☆☆☆☆">⭐☆☆☆☆</option>
+
+</select>
+
+<textarea
+id="reviewText"
+placeholder="Write your review..."
+rows="4"></textarea>
+
+<button
+class="cart-btn"
+onclick="addReview()">
+
+Submit Review
+
+</button>
+
+</div>
+
+<div id="reviewsContainer"></div>
+
+</section>
+</div>
+
+</section>
+
+<script src="js/products.js"></script>
+<script src="js/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FashionWear | My Orders</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <nav class="navbar">
+
+                <!-- Logo -->
+
+                <div class="logo">
+
+                    <a href="index.html">FashionWear</a>
+
+                </div>
+
+                <!-- Navigation -->
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="products.html">Products</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+                <!-- Icons -->
+
+                <div class="nav-icons">
+
+                    <a href="#" title="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+
+                    <a href="wishlist.html" title="Wishlist">
+                        <i class="fa-solid fa-heart"></i>
+                    </a>
+
+                    <a href="orders.html" title="My Orders">
+                        <i class="fa-solid fa-box"></i>
+                    </a>
+
+                    <a href="profile.html" title="Profile">
+                        <i class="fa-solid fa-user"></i>
+                    </a>
+
+                    <a href="cart.html" class="cart-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span id="cartCount">0</span>
+
+                    </a>
+
+                    <a href="login.html" class="login-btn">
+
+                        Login
+
+                    </a>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ================= ORDERS ================= -->
+
+    <section class="orders-section">
+
+        <div class="container">
+
+            <h1 class="section-title">My Orders</h1>
+
+            <div id="ordersContainer"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>&copy; 2026 FashionWear. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/orders.js"></script>
+
+    <script>
+
+        // Update Cart Count
+
+        function updateCartCount() {
+
+            const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+            const total = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+            const badge = document.getElementById("cartCount");
+
+            if (badge) {
+
+                badge.textContent = total;
+
+            }
+
+        }
+
+        updateCartCount();
+
+    </script>
+
+</body>
+
+</html>

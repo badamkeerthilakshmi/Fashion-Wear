@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FashionWear | Products</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container">
+
+<nav class="navbar">
+
+<div class="logo">
+<a href="index.html">FashionWear</a>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html" class="active">Products</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="javascript:void(0)" id="searchBtn" title="Search">
+<i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+<a href="wishlist.html" title="Wishlist">
+<i class="fa-regular fa-heart"></i>
+</a>
+
+<a href="orders.html" title="Orders">
+<i class="fa-solid fa-box"></i>
+</a>
+
+<a href="profile.html" title="Profile">
+<i class="fa-solid fa-user"></i>
+</a>
+
+<a href="cart.html" class="cart-icon">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="login.html" class="login-btn">
+
+Login
+
+</a>
+
+</div>
+
+</nav>
+
+</div>
+
+</header>
+
+<!-- Banner -->
+
+<section class="products-banner">
+
+<div class="container">
+
+<h1>Our Products</h1>
+
+<p>
+
+Discover the latest collections for Men, Women, Kids and Accessories.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-section" id="searchSection" style="display:none;">
+
+<div class="container">
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search products...">
+
+<button>
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Category -->
+
+<section class="filter-section">
+
+<div class="container">
+
+<div class="filters">
+
+<button class="filter-btn active" data-category="All">
+
+All
+
+</button>
+
+<button class="filter-btn" data-category="Men">
+
+Men
+
+</button>
+
+<button class="filter-btn" data-category="Women">
+
+Women
+
+</button>
+
+<button class="filter-btn" data-category="Kids">
+
+Kids
+
+</button>
+
+<button class="filter-btn" data-category="Accessories">
+
+Accessories
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Products -->
+
+<section class="products">
+
+<div class="container">
+
+<div class="product-grid" id="productGrid">
+
+<!-- Products loaded from products.js -->
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/products.js"></script>
+<script src="js/auth.js"></script>
+</body>
+
+</html>
